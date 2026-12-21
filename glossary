@@ -1,0 +1,12 @@
+# Glossary
+
+- **Threat:** Anything that could cause harm to a system.
+- **Vulnerability:** A weakness a threat can exploit.
+- **Risk:** The chance a threat exploits a vulnerability, and the impact if it does.
+- **Exploit:** A method or tool that takes advantage of a vulnerability.
+- **Phishing:** Tricking someone into giving up information, often by fake emails.
+- **Malware:** Malicious software such as viruses, worms or ransomware.
+- **Encryption:** Scrambling data so only someone with the key can read it.
+- **Hash:** A fixed-length fingerprint of data, used to check integrity.
+- **Firewall:** A filter that allows or blocks network traffic by rules.
+- **Two-factor authentication (2FA):** Logging in with two proofs, such as a password and a code.
