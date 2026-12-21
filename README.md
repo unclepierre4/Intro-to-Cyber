@@ -13,7 +13,7 @@ A beginner-friendly introduction to cybersecurity, written by a BIUST engineerin
 Students and self-learners in Botswana and across Africa who want a free, clear starting point without needing prior experience.
 
 ## Roadmap
-- [ ] Add notes for each core topic
+- [x] Add notes for each core topic
 - [ ] Add beginner lab exercises
 - [ ] Add a glossary
 - [ ] Accept contributions from other students
