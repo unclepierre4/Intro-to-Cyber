@@ -14,7 +14,7 @@ Students and self-learners in Botswana and across Africa who want a free, clear 
 
 ## Roadmap
 - [x] Add notes for each core topic
-- [ ] Add beginner lab exercises
+- [x] Add beginner lab exercises
 - [ ] Add a glossary
 - [ ] Accept contributions from other students
 
